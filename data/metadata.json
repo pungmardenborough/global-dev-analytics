@@ -1,0 +1,31 @@
+{
+  "fetched_at_utc": "2026-12-16T12:21:33.766295+00:00",
+  "source": "World Bank Open Data API v2",
+  "year_range": [
+    2000,
+    2023
+  ],
+  "countries": 12,
+  "row_count": 288,
+  "completeness_pct": {
+    "gdp_per_capita": 100.0,
+    "life_expectancy": 100.0,
+    "renewable_energy_pct": 91.67,
+    "internet_users_pct": 100.0,
+    "co2_per_capita": 100.0
+  },
+  "indicators": {
+    "NY.GDP.PCAP.CD": "gdp_per_capita",
+    "SP.DYN.LE00.IN": "life_expectancy",
+    "EG.FEC.RNEW.ZS": "renewable_energy_pct",
+    "IT.NET.USER.ZS": "internet_users_pct",
+    "EN.GHG.CO2.PC.CE.AR5": "co2_per_capita"
+  },
+  "source_urls": {
+    "gdp_per_capita": "https://api.worldbank.org/v2/country/IDN;SGP;MYS;THA;VNM;USA;JPN;DEU;GBR;CHN;IND;BRA/indicator/NY.GDP.PCAP.CD?format=json&date=2000:2023",
+    "life_expectancy": "https://api.worldbank.org/v2/country/IDN;SGP;MYS;THA;VNM;USA;JPN;DEU;GBR;CHN;IND;BRA/indicator/SP.DYN.LE00.IN?format=json&date=2000:2023",
+    "renewable_energy_pct": "https://api.worldbank.org/v2/country/IDN;SGP;MYS;THA;VNM;USA;JPN;DEU;GBR;CHN;IND;BRA/indicator/EG.FEC.RNEW.ZS?format=json&date=2000:2023",
+    "internet_users_pct": "https://api.worldbank.org/v2/country/IDN;SGP;MYS;THA;VNM;USA;JPN;DEU;GBR;CHN;IND;BRA/indicator/IT.NET.USER.ZS?format=json&date=2000:2023",
+    "co2_per_capita": "https://api.worldbank.org/v2/country/IDN;SGP;MYS;THA;VNM;USA;JPN;DEU;GBR;CHN;IND;BRA/indicator/EN.GHG.CO2.PC.CE.AR5?format=json&date=2000:2023"
+  }
+}

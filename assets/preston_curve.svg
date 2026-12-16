@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" role="img" aria-label="Preston Curve 2023">
+  <rect width="960" height="480" rx="12" fill="#0D1117" />
+  <rect x="0.5" y="0.5" width="959" height="479" rx="11.5" fill="none" stroke="#1E293B" />
+  <text x="85" y="38" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">Preston Curve: GDP per Capita vs. Life Expectancy (2023)</text>
+  <text x="85" y="58" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13">World Bank Open Data  ·  Log-linear OLS fit across 12 ASEAN &amp; Global Major economies</text>
+  <rect x="775" y="22" width="140" height="28" rx="14" fill="#1E293B" stroke="#334155" />
+  <text x="845" y="40" text-anchor="middle" fill="#38BDF8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">R² = 0.753</text>
+  <line x1="85" y1="377.6" x2="915" y2="377.6" stroke="#1E293B" stroke-width="1" />
+  <text x="73" y="381.6" text-anchor="end" fill="#64748B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11">70 yr</text>
+  <line x1="85" y1="302.7" x2="915" y2="302.7" stroke="#1E293B" stroke-width="1" />
+  <text x="73" y="306.7" text-anchor="end" fill="#64748B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11">74 yr</text>
+  <line x1="85" y1="227.8" x2="915" y2="227.8" stroke="#1E293B" stroke-width="1" />
+  <text x="73" y="231.8" text-anchor="end" fill="#64748B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11">78 yr</text>
+  <line x1="85" y1="152.9" x2="915" y2="152.9" stroke="#1E293B" stroke-width="1" />
+  <text x="73" y="156.9" text-anchor="end" fill="#64748B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11">82 yr</text>
+  <line x1="85" y1="78.0" x2="915" y2="78.0" stroke="#1E293B" stroke-width="1" />
+  <text x="73" y="82.0" text-anchor="end" fill="#64748B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11">86 yr</text>
+  <line x1="131.6" y1="78" x2="131.6" y2="415" stroke="#1E293B" stroke-width="1" />
+  <text x="131.6" y="435" text-anchor="middle" fill="#64748B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11">$2k</text>
+  <line x1="315.1" y1="78" x2="315.1" y2="415" stroke="#1E293B" stroke-width="1" />
+  <text x="315.1" y="435" text-anchor="middle" fill="#64748B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11">$5k</text>
+  <line x1="453.9" y1="78" x2="453.9" y2="415" stroke="#1E293B" stroke-width="1" />
+  <text x="453.9" y="435" text-anchor="middle" fill="#64748B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11">$10k</text>
+  <line x1="637.4" y1="78" x2="637.4" y2="415" stroke="#1E293B" stroke-width="1" />
+  <text x="637.4" y="435" text-anchor="middle" fill="#64748B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11">$25k</text>
+  <line x1="776.2" y1="78" x2="776.2" y2="415" stroke="#1E293B" stroke-width="1" />
+  <text x="776.2" y="435" text-anchor="middle" fill="#64748B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11">$50k</text>
+  <line x1="893.9" y1="78" x2="893.9" y2="415" stroke="#1E293B" stroke-width="1" />
+  <text x="893.9" y="435" text-anchor="middle" fill="#64748B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11">$90k</text>
+  <line x1="85.0" y1="360.1" x2="915.0" y2="135.5" stroke="#34D399" stroke-width="2.5" stroke-dasharray="6,5" opacity="0.9" />
+  <circle cx="461.3" cy="268.1" r="6.5" fill="#818CF8" stroke="#0D1117" stroke-width="2" />
+  <text x="470.3" y="260.1" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">BRA</text>
+  <circle cx="505.7" cy="228.7" r="6.5" fill="#818CF8" stroke="#0D1117" stroke-width="2" />
+  <text x="514.7" y="220.7" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">CHN</text>
+  <circle cx="794.5" cy="170.8" r="6.5" fill="#818CF8" stroke="#0D1117" stroke-width="2" />
+  <text x="803.5" y="162.8" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">DEU</text>
+  <circle cx="775.9" cy="167.2" r="6.5" fill="#818CF8" stroke="#0D1117" stroke-width="2" />
+  <text x="784.9" y="180.2" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">GBR</text>
+  <circle cx="310.1" cy="356.1" r="6.5" fill="#38BDF8" stroke="#0D1117" stroke-width="2" />
+  <text x="319.1" y="348.1" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">IDN</text>
+  <circle cx="171.0" cy="340.1" r="6.5" fill="#818CF8" stroke="#0D1117" stroke-width="2" />
+  <text x="180.0" y="332.1" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">IND</text>
+  <circle cx="706.0" cy="114.7" r="6.5" fill="#818CF8" stroke="#0D1117" stroke-width="2" />
+  <text x="715.0" y="127.7" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">JPN</text>
+  <circle cx="479.9" cy="252.9" r="6.5" fill="#38BDF8" stroke="#0D1117" stroke-width="2" />
+  <text x="488.9" y="244.9" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">MYS</text>
+  <circle cx="885.7" cy="132.3" r="6.5" fill="#38BDF8" stroke="#0D1117" stroke-width="2" />
+  <text x="894.7" y="124.3" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">SGP</text>
+  <circle cx="388.4" cy="257.5" r="6.5" fill="#38BDF8" stroke="#0D1117" stroke-width="2" />
+  <text x="397.4" y="249.5" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">THA</text>
+  <circle cx="876.7" cy="220.6" r="6.5" fill="#818CF8" stroke="#0D1117" stroke-width="2" />
+  <text x="885.7" y="212.6" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">USA</text>
+  <circle cx="285.9" cy="291.7" r="6.5" fill="#38BDF8" stroke="#0D1117" stroke-width="2" />
+  <text x="294.9" y="283.7" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">VNM</text>
+  <circle cx="95" cy="460" r="5" fill="#38BDF8" />
+  <text x="107" y="464" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12">ASEAN</text>
+  <circle cx="180" cy="460" r="5" fill="#818CF8" />
+  <text x="192" y="464" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12">Global Majors</text>
+  <line x1="300" y1="460" x2="330" y2="460" stroke="#34D399" stroke-width="2.5" stroke-dasharray="5,4" />
+  <text x="338" y="464" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12">OLS Log-Linear Fit</text>
+</svg>
